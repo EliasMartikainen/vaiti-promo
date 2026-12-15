@@ -1183,7 +1183,7 @@ document.addEventListener('click', function(e){
         </div>
 
         <div class="map-stats">
-          <div><span class="m-num">2</span><span class="m-lbl">Tuotannossa</span></div>
+          <div><span class="m-num">3</span><span class="m-lbl">Tuotannossa</span></div>
           <div><span class="m-num">343</span><span class="m-lbl">Seurakuntaa Suomessa</span></div>
         </div>
       </div>
@@ -1267,7 +1267,7 @@ const obs = new IntersectionObserver(els=>{
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 
 /* ── D3 kuntakartta ── */
-const ACTIVE = new Set(['240', '241']);  // Kemi + Keminmaa
+const ACTIVE = new Set(['240', '241', '851']);  // Kemi + Keminmaa + Tornio
 
 const tip = document.getElementById('d3-tooltip');
 
